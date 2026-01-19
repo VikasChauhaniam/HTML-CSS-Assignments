@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            background-color: rgb(90, 35, 35);
+            width: 100vw;
+            height: 100vh;
+        }
+        .content {
+            background-color: rgb(221, 104, 104);
+            max-width: 1200px;
+            min-height: 80px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns : 1fr 2fr;
+            gap : 10px;
+            font-size: xx-large;
+            
+        }
+        .left {
+            background-color: rgb(241, 220, 128);
+            display: grid;
+            display:flex;
+            align-items: center;
+            padding: 10px;
+            
+        }
+
+        .right {
+            background-color: rgb(50, 50, 93);
+            display:flex;
+            align-items: center;
+            padding: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <div class="left">
+                left
+            </div>
+            <div class="right">
+                right
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>

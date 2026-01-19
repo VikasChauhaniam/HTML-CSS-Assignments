@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            background-color: #0D1117;
+            width: 100vw;
+            height: 100vh;
+        }
+
+        .content {
+            max-width: 1160px;
+            min-height: 300px;
+            margin: 0px auto;
+            color: #9BA3B4;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            column-gap: 10px;
+        }
+
+        .left {
+            /* background-color: rgb(247, 129, 129); */
+            flex: 1;
+            padding: 10px 25px;
+        }
+
+        .left-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+        }
+
+        
+
+        .left-text{
+            line-height: 25px;
+        }
+
+        .right {
+            /* background-color: rgb(104, 104, 248); */
+            flex: 2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .right-content {
+            /* background-color: green; */
+            display: grid;
+            grid-template-columns: auto auto auto;
+            width: 100%;
+            row-gap: 8px;
+            padding: 20px 30px;
+        }
+
+        .lang {
+            display: flex;
+            align-items: center;
+        }
+
+        img {
+            width: 40px;
+            height: 40px;
+        }
+
+        .lang-name {
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class = "container">
+        <div class = "content">
+            <div class="left">
+                <div class="left-content">
+                    <h2>Code in any Language</h2>
+                    <div class="left-text">
+                        VS Code supports almost every major programming language. Several ship in the box, like JavaScript, TypeScript, CSS, and HTML, but extensions for others can be found in the VS Code Marketplace. 
+                    </div>
+                </div>
+            </div>
+            <div class="right">
+                <div class="right-content">
+                    <div class="lang">
+                        <div class="lang-img">
+                            <img src="https://code.visualstudio.com/assets/home/language-js.png">
+                        </div>
+                        <div class="lang-name">
+                            JavaScript
+                        </div>
+                    </div>
+                    <div class="lang">
+                        <div class="lang-img">
+                            <img src="https://code.visualstudio.com/assets/home/language-ts.png">
+                        </div>
+                        <div class="lang-name">
+                            TypeScript
+                        </div>
+                    </div>
+                    <div class="lang">
+                        <div class="lang-img">
+                            <img src="https://code.visualstudio.com/assets/home/language-python.png">
+                        </div>
+                        <div class="lang-name">
+                            Python
+                        </div>
+                    </div>
+                    <div class="lang">
+                        <div class="lang-img">
+                            <img src="https://code.visualstudio.com/assets/home/language-cs.png">
+                        </div>
+                        <div class="lang-name">
+                            C#
+                        </div>
+                    </div>
+                    <div class="lang">
+                        <div class="lang-img">
+                            <img src="https://code.visualstudio.com/assets/home/language-cpp.png">
+                        </div>
+                        <div class="lang-name">
+                            C++
+                        </div>
+                    </div>
+                    <div class="lang">
+                        <div class="lang-img">
+                            <img src="https://code.visualstudio.com/assets/home/language-html.png">
+                        </div>
+                        <div class="lang-name">
+                            HTML
+                        </div>
+                    </div>
+                    <div class="lang">
+                        <div class="lang-img"> 
+                            <img src="https://code.visualstudio.com/assets/home/language-java.png">
+                        </div>
+                        <div class="lang-name">
+                            Java
+                        </div>
+                    </div>
+                    <div class="lang">
+                        <div class="lang-img">
+                            <img src="https://code.visualstudio.com/assets/home/language-json.png">
+                        </div>
+                        <div class="lang-name">
+                            JSON
+                        </div>
+                    </div>
+                    <div class="lang">
+                        <div class="lang-img">
+                            <img src="https://code.visualstudio.com/assets/home/language-php.png">
+                        </div>
+                        <div class="lang-name">
+                            PHP
+                        </div>
+                    </div>
+                    <div class="lang">
+                        <div class="lang-img">
+                            <img src="https://code.visualstudio.com/assets/home/language-markdown.png">
+                        </div>
+                        <div class="lang-name">
+                            Markdown
+                        </div>
+                    </div>
+                    <div class="lang">
+                        <div class="lang-img">
+                            <img src="https://code.visualstudio.com/assets/home/language-powershell.png">
+                        </div>
+                        <div class="lang-name">
+                            Powershell
+                        </div>
+                    </div>
+                    <div class="lang">
+                        <div class="lang-img">
+                            <img src="https://code.visualstudio.com/assets/home/language-yaml.png">
+                        </div>
+                        <div class="lang-name">
+                            YAML
+                        </div>
+                    </div>
+                </div>  
+            </div>
+        </div>
+    </div>
+</body>
+</html>
